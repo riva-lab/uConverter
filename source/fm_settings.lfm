@@ -1,0 +1,619 @@
+object fmSettings: TfmSettings
+  Left = 378
+  Height = 408
+  Top = 143
+  Width = 522
+  AutoSize = True
+  BorderIcons = [biSystemMenu]
+  Caption = 'Настройки'
+  ClientHeight = 408
+  ClientWidth = 522
+  OnClose = FormClose
+  OnCreate = FormCreate
+  OnShow = FormShow
+  Position = poMainFormCenter
+  SessionProperties = 'cbBitBtnCount.Text;cbBitBtnSize.Text;cbLanguage.ItemIndex;cbMinimizeToTray.Checked;cbShowCopyButton.Checked;cbShowSplash.Checked;dlgFontBB.Font;dlgFontField.Font;rbShowAll.Checked;rbShowBitBtn.Checked;rbShowFields.Checked;rbShowMenu.Checked;rbShowMenuAll.Checked;rbShowToolbar.Checked;sbColor0.Color;sbColor1.Color'
+  ShowHint = True
+  LCLVersion = '1.6.4.0'
+  object PageCtrl: TPageControl
+    Left = 0
+    Height = 354
+    Top = 0
+    Width = 522
+    ActivePage = tsGeneral
+    Align = alClient
+    TabIndex = 0
+    TabOrder = 0
+    object tsGeneral: TTabSheet
+      Caption = 'Общие'
+      ChildSizing.LeftRightSpacing = 10
+      ChildSizing.TopBottomSpacing = 10
+      ChildSizing.HorizontalSpacing = 5
+      ChildSizing.VerticalSpacing = 5
+      ChildSizing.EnlargeHorizontal = crsScaleChilds
+      ChildSizing.Layout = cclLeftToRightThenTopToBottom
+      ChildSizing.ControlsPerLine = 1
+      ClientHeight = 326
+      ClientWidth = 514
+      object pLanguage: TPanel
+        Left = 10
+        Height = 23
+        Top = 10
+        Width = 494
+        AutoSize = True
+        BevelOuter = bvNone
+        ChildSizing.HorizontalSpacing = 10
+        ChildSizing.VerticalSpacing = 5
+        ChildSizing.EnlargeHorizontal = crsScaleChilds
+        ChildSizing.Layout = cclLeftToRightThenTopToBottom
+        ChildSizing.ControlsPerLine = 2
+        ClientHeight = 23
+        ClientWidth = 494
+        TabOrder = 0
+        object cbLanguage: TComboBox
+          Left = 0
+          Height = 23
+          Top = 0
+          Width = 346
+          Constraints.MinWidth = 240
+          ItemHeight = 15
+          OnChange = cbLanguageChange
+          Style = csDropDownList
+          TabOrder = 0
+        end
+        object lbLanguage: TLabel
+          Left = 356
+          Height = 23
+          Top = 0
+          Width = 138
+          Caption = 'Язык интерфейса'
+          Layout = tlCenter
+          ParentColor = False
+        end
+      end
+      object Shape1: TShape
+        Left = 10
+        Height = 5
+        Top = 38
+        Width = 494
+        Brush.Color = clScrollBar
+        Constraints.MaxHeight = 5
+        Constraints.MinHeight = 5
+        Pen.Style = psClear
+      end
+      object pShowMenu: TPanel
+        Left = 10
+        Height = 19
+        Top = 48
+        Width = 494
+        AutoSize = True
+        BevelOuter = bvNone
+        ChildSizing.HorizontalSpacing = 10
+        ChildSizing.VerticalSpacing = 5
+        ChildSizing.Layout = cclLeftToRightThenTopToBottom
+        ChildSizing.ControlsPerLine = 4
+        ClientHeight = 19
+        ClientWidth = 494
+        TabOrder = 4
+        object lbShowMenuKind: TLabel
+          Left = 0
+          Height = 19
+          Top = 0
+          Width = 69
+          Caption = 'Управление:'
+          Layout = tlCenter
+          ParentColor = False
+        end
+        object rbShowMenu: TRadioButton
+          Left = 79
+          Height = 19
+          Top = 0
+          Width = 123
+          Caption = 'стандартное меню'
+          TabOrder = 0
+        end
+        object rbShowToolbar: TRadioButton
+          Left = 212
+          Height = 19
+          Top = 0
+          Width = 102
+          Caption = 'панель кнопок'
+          Checked = True
+          TabOrder = 1
+          TabStop = True
+        end
+        object rbShowMenuAll: TRadioButton
+          Left = 324
+          Height = 19
+          Top = 0
+          Width = 61
+          Caption = 'полное'
+          TabOrder = 2
+        end
+      end
+      object Shape4: TShape
+        Left = 10
+        Height = 5
+        Top = 72
+        Width = 494
+        Brush.Color = clScrollBar
+        Constraints.MaxHeight = 5
+        Constraints.MinHeight = 5
+        Pen.Style = psClear
+      end
+      object pBitBtn1: TPanel
+        Left = 10
+        Height = 19
+        Top = 82
+        Width = 494
+        AutoSize = True
+        BevelOuter = bvNone
+        ChildSizing.HorizontalSpacing = 10
+        ChildSizing.VerticalSpacing = 5
+        ChildSizing.Layout = cclLeftToRightThenTopToBottom
+        ChildSizing.ControlsPerLine = 4
+        ClientHeight = 19
+        ClientWidth = 494
+        TabOrder = 3
+        object lbShowKind: TLabel
+          Left = 0
+          Height = 19
+          Top = 0
+          Width = 68
+          Caption = 'Показывать:'
+          Layout = tlCenter
+          ParentColor = False
+        end
+        object rbShowBitBtn: TRadioButton
+          Left = 78
+          Height = 19
+          Top = 0
+          Width = 110
+          Caption = 'битовые кнопки'
+          TabOrder = 0
+        end
+        object rbShowFields: TRadioButton
+          Left = 198
+          Height = 19
+          Top = 0
+          Width = 81
+          Caption = 'поля ввода'
+          TabOrder = 1
+        end
+        object rbShowAll: TRadioButton
+          Left = 289
+          Height = 19
+          Top = 0
+          Width = 38
+          Caption = 'все'
+          Checked = True
+          TabOrder = 2
+          TabStop = True
+        end
+      end
+      object Shape5: TShape
+        Left = 10
+        Height = 5
+        Top = 106
+        Width = 494
+        Brush.Color = clScrollBar
+        Constraints.MaxHeight = 5
+        Constraints.MinHeight = 5
+        Pen.Style = psClear
+      end
+      object cbMinimizeToTray: TCheckBox
+        Left = 10
+        Height = 19
+        Top = 116
+        Width = 494
+        Caption = 'Сворачивать в трей'
+        TabOrder = 1
+      end
+      object cbShowSplash: TCheckBox
+        Left = 10
+        Height = 19
+        Top = 140
+        Width = 494
+        Caption = 'Показывать заставку при запуске'
+        Checked = True
+        State = cbChecked
+        TabOrder = 2
+      end
+    end
+    object tsBitButtons: TTabSheet
+      Caption = 'Битовые кнопки'
+      ChildSizing.LeftRightSpacing = 10
+      ChildSizing.TopBottomSpacing = 10
+      ChildSizing.HorizontalSpacing = 5
+      ChildSizing.VerticalSpacing = 5
+      ChildSizing.EnlargeHorizontal = crsScaleChilds
+      ChildSizing.Layout = cclLeftToRightThenTopToBottom
+      ChildSizing.ControlsPerLine = 1
+      ClientHeight = 326
+      ClientWidth = 514
+      object btnBitBtnFont: TButton
+        Left = 10
+        Height = 25
+        Top = 10
+        Width = 494
+        Caption = 'Шрифт ...'
+        OnClick = btnFontClick
+        TabOrder = 2
+      end
+      object Shape2: TShape
+        Left = 10
+        Height = 5
+        Top = 40
+        Width = 494
+        Brush.Color = clScrollBar
+        Constraints.MaxHeight = 5
+        Constraints.MinHeight = 5
+        Pen.Style = psClear
+      end
+      object pBBParam: TPanel
+        Left = 10
+        Height = 51
+        Top = 50
+        Width = 494
+        AutoSize = True
+        BevelOuter = bvNone
+        ChildSizing.HorizontalSpacing = 10
+        ChildSizing.VerticalSpacing = 5
+        ChildSizing.EnlargeHorizontal = crsScaleChilds
+        ChildSizing.Layout = cclLeftToRightThenTopToBottom
+        ChildSizing.ControlsPerLine = 2
+        ClientHeight = 51
+        ClientWidth = 494
+        TabOrder = 0
+        object cbBitBtnCount: TComboBox
+          Left = 0
+          Height = 23
+          Top = 0
+          Width = 270
+          Constraints.MinWidth = 240
+          ItemHeight = 15
+          TabOrder = 0
+        end
+        object lbBits: TLabel
+          Left = 280
+          Height = 23
+          Top = 0
+          Width = 214
+          Caption = 'Разрядность двоичного числа, бит'
+          Layout = tlCenter
+          ParentColor = False
+        end
+        object cbBitBtnSize: TComboBox
+          Left = 0
+          Height = 23
+          Top = 28
+          Width = 270
+          Constraints.MinWidth = 240
+          ItemHeight = 15
+          OnChange = btnFontClick
+          TabOrder = 1
+        end
+        object lbSize: TLabel
+          Left = 280
+          Height = 23
+          Top = 28
+          Width = 214
+          Caption = 'Размер, пиксели'
+          Layout = tlCenter
+          ParentColor = False
+        end
+      end
+      object gbBBColor: TGroupBox
+        Left = 10
+        Height = 53
+        Top = 106
+        Width = 494
+        Caption = 'Цвет'
+        ChildSizing.LeftRightSpacing = 4
+        ChildSizing.TopBottomSpacing = 4
+        ChildSizing.HorizontalSpacing = 4
+        ChildSizing.VerticalSpacing = 4
+        ChildSizing.EnlargeVertical = crsHomogenousSpaceResize
+        ChildSizing.ControlsPerLine = 3
+        ClientHeight = 33
+        ClientWidth = 490
+        TabOrder = 1
+        object sbColor0: TSpeedButton
+          Left = 4
+          Height = 25
+          Top = 4
+          Width = 32
+          Align = alLeft
+          Flat = True
+          Transparent = False
+          OnClick = onChangeColor
+        end
+        object sbColor1: TSpeedButton
+          Left = 40
+          Height = 25
+          Top = 4
+          Width = 32
+          Align = alLeft
+          Flat = True
+          Transparent = False
+          OnClick = onChangeColor
+        end
+        object btnColorReset: TButton
+          Left = 76
+          Height = 25
+          Top = 4
+          Width = 410
+          Align = alClient
+          Caption = 'По умолчанию'
+          OnClick = onChangeColor
+          TabOrder = 0
+        end
+      end
+    end
+    object tsFields: TTabSheet
+      Caption = 'Поля ввода'
+      ChildSizing.LeftRightSpacing = 10
+      ChildSizing.TopBottomSpacing = 10
+      ChildSizing.HorizontalSpacing = 5
+      ChildSizing.VerticalSpacing = 5
+      ChildSizing.EnlargeHorizontal = crsScaleChilds
+      ChildSizing.Layout = cclLeftToRightThenTopToBottom
+      ChildSizing.ControlsPerLine = 1
+      ClientHeight = 326
+      ClientWidth = 514
+      object btnFieldFont: TButton
+        Left = 10
+        Height = 25
+        Top = 10
+        Width = 494
+        Caption = 'Шрифт ...'
+        OnClick = btnFontClick
+        TabOrder = 1
+      end
+      object Shape3: TShape
+        Left = 10
+        Height = 5
+        Top = 40
+        Width = 494
+        Brush.Color = clScrollBar
+        Constraints.MaxHeight = 5
+        Constraints.MinHeight = 5
+        Pen.Style = psClear
+      end
+      object pSystems: TPanel
+        Left = 10
+        Height = 130
+        Top = 50
+        Width = 494
+        AutoSize = True
+        BevelOuter = bvNone
+        ChildSizing.HorizontalSpacing = 10
+        ChildSizing.VerticalSpacing = 5
+        ChildSizing.EnlargeHorizontal = crsScaleChilds
+        ChildSizing.Layout = cclLeftToRightThenTopToBottom
+        ChildSizing.ControlsPerLine = 2
+        ClientHeight = 130
+        ClientWidth = 494
+        TabOrder = 0
+        object gbSysSelect: TGroupBox
+          Left = 0
+          Height = 130
+          Top = 0
+          Width = 215
+          Caption = 'Системы счисления'
+          ChildSizing.LeftRightSpacing = 5
+          ChildSizing.TopBottomSpacing = 5
+          ChildSizing.HorizontalSpacing = 10
+          ChildSizing.VerticalSpacing = 5
+          ChildSizing.EnlargeHorizontal = crsScaleChilds
+          ChildSizing.Layout = cclLeftToRightThenTopToBottom
+          ChildSizing.ControlsPerLine = 1
+          ClientHeight = 110
+          ClientWidth = 211
+          TabOrder = 1
+          object clSystems: TCheckListBox
+            Left = 5
+            Height = 100
+            Top = 5
+            Width = 201
+            BorderStyle = bsNone
+            ItemHeight = 0
+            OnClick = onSystemsClick
+            TabOrder = 0
+          end
+        end
+        object gbCopyFmt: TGroupBox
+          Left = 225
+          Height = 130
+          Top = 0
+          Width = 269
+          Caption = 'Формат копирования'
+          ChildSizing.LeftRightSpacing = 5
+          ChildSizing.TopBottomSpacing = 5
+          ChildSizing.HorizontalSpacing = 10
+          ChildSizing.VerticalSpacing = 5
+          ChildSizing.EnlargeHorizontal = crsScaleChilds
+          ChildSizing.Layout = cclLeftToRightThenTopToBottom
+          ChildSizing.ControlsPerLine = 1
+          ClientHeight = 110
+          ClientWidth = 265
+          TabOrder = 0
+          object edCopyPrefix: TEdit
+            Left = 5
+            Height = 23
+            Top = 5
+            Width = 255
+            Constraints.MinWidth = 150
+            OnChange = onSystemsClick
+            TabOrder = 0
+            TextHint = 'Префикс'
+          end
+          object edCopySuffix: TEdit
+            Left = 5
+            Height = 23
+            Top = 33
+            Width = 255
+            Constraints.MinWidth = 150
+            OnChange = onSystemsClick
+            TabOrder = 1
+            TextHint = 'Суффикс'
+          end
+          object lbCopyInfo: TLabel
+            Left = 5
+            Height = 15
+            Top = 61
+            Width = 255
+            Caption = 'lbCopyInfo'
+            ParentColor = False
+          end
+        end
+      end
+      object cbShowCopyButton: TCheckBox
+        Left = 10
+        Height = 19
+        Top = 185
+        Width = 494
+        Caption = 'Показывать кнопки копирования'
+        Checked = True
+        State = cbChecked
+        TabOrder = 2
+      end
+    end
+  end
+  object pControls: TPanel
+    Left = 0
+    Height = 54
+    Top = 354
+    Width = 522
+    Align = alBottom
+    AutoSize = True
+    BevelOuter = bvNone
+    ChildSizing.HorizontalSpacing = 10
+    ChildSizing.VerticalSpacing = 10
+    ChildSizing.Layout = cclTopToBottomThenLeftToRight
+    ChildSizing.ControlsPerLine = 1
+    ClientHeight = 54
+    ClientWidth = 522
+    TabOrder = 1
+    object pButtons: TPanel
+      Left = 72
+      Height = 54
+      Top = 0
+      Width = 450
+      Align = alRight
+      AutoSize = True
+      BevelOuter = bvNone
+      ChildSizing.LeftRightSpacing = 10
+      ChildSizing.TopBottomSpacing = 10
+      ChildSizing.HorizontalSpacing = 5
+      ChildSizing.VerticalSpacing = 10
+      ChildSizing.Layout = cclTopToBottomThenLeftToRight
+      ChildSizing.ControlsPerLine = 1
+      ClientHeight = 54
+      ClientWidth = 450
+      TabOrder = 0
+      object bbDefaults: TBitBtn
+        Left = 10
+        Height = 34
+        Top = 10
+        Width = 140
+        Action = fmMain.acReset
+        BorderSpacing.InnerBorder = 4
+        Constraints.MinWidth = 140
+        TabOrder = 0
+      end
+      object bbCancel: TBitBtn
+        Left = 155
+        Height = 34
+        Top = 10
+        Width = 140
+        Action = acCancel
+        BorderSpacing.InnerBorder = 4
+        Constraints.MinWidth = 140
+        TabOrder = 1
+      end
+      object bbApply: TBitBtn
+        Left = 300
+        Height = 34
+        Top = 10
+        Width = 140
+        Action = acOK
+        BorderSpacing.InnerBorder = 4
+        Constraints.MinWidth = 140
+        TabOrder = 2
+      end
+    end
+  end
+  object SettingsActionList: TActionList
+    Images = fmMain.imImages16
+    left = 150
+    top = 285
+    object acOK: TAction
+      Caption = 'Применить'
+      ImageIndex = 7
+      OnExecute = acOKExecute
+    end
+    object acCancel: TAction
+      Caption = 'Отмена'
+      ImageIndex = 5
+      OnExecute = acCancelExecute
+      ShortCut = 27
+    end
+  end
+  object IniStorageSettings: TIniPropStorage
+    StoredValues = <>
+    OnSavingProperties = IniStorageSettingsSavingProperties
+    OnRestoreProperties = IniStorageSettingsRestore
+    left = 45
+    top = 285
+  end
+  object dlgFontField: TFontDialog
+    Font.Height = -19
+    Font.Name = 'Consolas'
+    Font.Pitch = fpFixed
+    Font.Quality = fqCleartypeNatural
+    MinFontSize = 0
+    MaxFontSize = 0
+    PreviewText = 'AbcТрм'
+    left = 385
+    top = 285
+  end
+  object dlgFontBB: TFontDialog
+    Font.Height = -19
+    Font.Name = 'Consolas'
+    Font.Pitch = fpFixed
+    Font.Quality = fqCleartypeNatural
+    MinFontSize = 0
+    MaxFontSize = 0
+    PreviewText = 'AbcТрм'
+    left = 280
+    top = 285
+  end
+  object dlgColor: TColorDialog
+    Color = clBlack
+    CustomColors.Strings = (
+      'ColorA=000000'
+      'ColorB=000080'
+      'ColorC=008000'
+      'ColorD=008080'
+      'ColorE=800000'
+      'ColorF=800080'
+      'ColorG=808000'
+      'ColorH=808080'
+      'ColorI=C0C0C0'
+      'ColorJ=0000FF'
+      'ColorK=00FF00'
+      'ColorL=00FFFF'
+      'ColorM=FF0000'
+      'ColorN=FF00FF'
+      'ColorO=FFFF00'
+      'ColorP=FFFFFF'
+      'ColorQ=C0DCC0'
+      'ColorR=F0CAA6'
+      'ColorS=F0FBFF'
+      'ColorT=A4A0A0'
+    )
+    left = 465
+    top = 285
+  end
+end

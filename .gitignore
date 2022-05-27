@@ -1,0 +1,10 @@
+*.dbg
+bin/*.exe
+bin/*.ini
+source/lib/
+source/backup/
+resources/original/active 16/
+resources/original/active 32/
+resources/original/disabled 16/
+resources/original/disabled 32/
+resources/original/Source/

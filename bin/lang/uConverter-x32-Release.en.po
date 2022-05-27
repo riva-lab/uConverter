@@ -1,0 +1,481 @@
+# Riva <--->, 2022.
+# Riva <--->, 2022.
+# Riva <--->, 2022.
+# Riva <--->, 2022.
+# Riva <--->, 2022.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-05-27 16:48+0300\n"
+"Last-Translator: Riva <--->\n"
+"Language-Team: 2022\n"
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Virtaal 0.7.1\n"
+
+#: fm_about.about_bit
+msgid "-битная"
+msgstr "-bit"
+
+#: fm_about.about_build
+msgid "сборка"
+msgstr "build"
+
+#: fm_about.about_descr
+msgid "микроКонвертер чисел\\n"
+msgstr "microConverter of numbers"
+
+#: fm_about.about_info
+msgid "информация"
+msgstr "information"
+
+#: fm_about.about_license
+msgid "лицензия"
+msgstr "license"
+
+#: fm_about.about_rights
+msgid "Все права защищены\\nСвободное ПО"
+msgstr "All rights reserved\\nFree software"
+
+#: fm_about.about_site
+msgid "сайт"
+msgstr "site"
+
+#: fm_about.about_version
+msgid "версия"
+msgstr "version"
+
+#: tfmconfirm.bbcancel.caption
+msgctxt "tfmconfirm.bbcancel.caption"
+msgid "Отмена"
+msgstr "Cancel"
+
+#: tfmconfirm.bbno.caption
+msgid "Нет"
+msgstr "No"
+
+#: tfmconfirm.bbyes.caption
+msgid "Да"
+msgstr "Yes"
+
+#: tfmconfirm.lbmessage.caption
+msgid "---"
+msgstr "---"
+
+#: tfmmain.acexit.caption
+msgid "Выход"
+msgstr "Exit"
+
+#: tfmmain.acexit.hint
+msgid "Завершить работу приложения"
+msgstr "Finish application work"
+
+#: tfmmain.acfileheader.caption
+msgid "Файл"
+msgstr "File"
+
+#: tfmmain.achelp.caption
+msgctxt "TFMMAIN.ACHELP.CAPTION"
+msgid "Справка"
+msgstr "Help"
+
+#: tfmmain.achelp.hint
+msgid "Открыть руководство пользователя"
+msgstr "Open user manual"
+
+#: tfmmain.achelpheader.caption
+msgctxt "tfmmain.achelpheader.caption"
+msgid "Справка"
+msgstr "Help"
+
+#: tfmmain.achelpmd.caption
+msgid "Справка в markdown"
+msgstr "Help in markdown"
+
+#: tfmmain.achelpmd.hint
+msgid "Открыть руководство пользователя в формате markdown"
+msgstr "Open user manual in markdown format"
+
+#: tfmmain.achelpnet.caption
+msgid "Справка в сети"
+msgstr "Help in web"
+
+#: tfmmain.achelpnet.hint
+msgid "Открыть руководство пользователя в репозитории (онлайн)"
+msgstr "Open user manual in repository (online)"
+
+#: tfmmain.acinfo.caption
+msgid "О приложении"
+msgstr "About"
+
+#: tfmmain.acinfo.hint
+msgid "Информация о приложении"
+msgstr "About this application"
+
+#: tfmmain.acmode1.caption
+msgid "Конвертер (1 операнд)"
+msgstr "Converter (1 operand)"
+
+#: tfmmain.acmode2.caption
+msgid "Калькулятор (2 операнда)"
+msgstr "Calculator (2 operands)"
+
+#: tfmmain.acmodeheader.caption
+msgid "Режим:"
+msgstr "Mode:"
+
+#: tfmmain.acmodetoolbar.hint
+msgid "Режим"
+msgstr "Mode"
+
+#: tfmmain.acopheader.caption
+msgid "Операнды"
+msgstr "Operands"
+
+#: tfmmain.acreset.caption
+msgctxt "tfmmain.acreset.caption"
+msgid "Сброс"
+msgstr "Reset"
+
+#: tfmmain.acresetops.caption
+msgctxt "tfmmain.acresetops.caption"
+msgid "Сбросить операнды"
+msgstr "Reset operands"
+
+#: tfmmain.acresetops.hint
+msgctxt "TFMMAIN.ACRESETOPS.HINT"
+msgid "Сбросить операнды"
+msgstr "Reset operands"
+
+#: tfmmain.acsettings.caption
+msgctxt "tfmmain.acsettings.caption"
+msgid "Настройки"
+msgstr "Settings"
+
+#: tfmmain.acsettings.hint
+msgid "Настройки приложения"
+msgstr "Application settings"
+
+#: tfmmain.acshowontop.caption
+msgid "Поверх всех окон"
+msgstr "Show on top"
+
+#: tfmmain.acshowontop.hint
+#| msgid "Показвать окно приложения поверх остальных окон"
+msgid "Показывать окно приложения поверх остальных окон"
+msgstr "Show application window on the top of other windows"
+
+#: tfmmain.acwebsite.caption
+msgid "Сайт"
+msgstr "Site"
+
+#: tfmmain.acwebsite.hint
+msgid "Открыть репозиторий приложения"
+msgstr "Open application repository"
+
+#: tfmmain.froperation.alopbin.aclsh.hint
+msgctxt "tfmmain.froperation.alopbin.aclsh.hint"
+msgid "Побитвый сдвиг влево"
+msgstr "Bitwise left shift"
+
+#: tfmmain.froperation.alopbin.acrsh.hint
+msgctxt "tfmmain.froperation.alopbin.acrsh.hint"
+msgid "Побитвый сдвиг вправо"
+msgstr "Bitwise right shift"
+
+#: tfmmain.menuitem12.caption
+msgctxt "TFMMAIN.MENUITEM12.CAPTION"
+msgid "-"
+msgstr "-"
+
+#: tfmmain.menuitem16.caption
+msgctxt "TFMMAIN.MENUITEM16.CAPTION"
+msgid "-"
+msgstr "-"
+
+#: tfmmain.menuitem22.caption
+#, fuzzy
+msgctxt "tfmmain.menuitem22.caption"
+msgid "-"
+msgstr "-"
+
+#: tfmmain.menuitem4.caption
+msgctxt "tfmmain.menuitem4.caption"
+msgid "-"
+msgstr "-"
+
+#: tfmmain.tbmain.caption
+msgid "tbMain"
+msgstr "tbMain"
+
+#: tfmmain.toolbutton5.caption
+msgid "ToolButton5"
+msgstr "ToolButton5"
+
+#: tfmmain.toolbutton6.caption
+msgid "ToolButton6"
+msgstr "ToolButton6"
+
+#: tfmsettings.accancel.caption
+msgctxt "tfmsettings.accancel.caption"
+msgid "Отмена"
+msgstr "Cancel"
+
+#: tfmsettings.acok.caption
+msgid "Применить"
+msgstr "Apply"
+
+#: tfmsettings.btnbitbtnfont.caption
+msgctxt "tfmsettings.btnbitbtnfont.caption"
+msgid "Шрифт ..."
+msgstr "Font ..."
+
+#: tfmsettings.btncolorreset.caption
+msgid "По умолчанию"
+msgstr "Defaults"
+
+#: tfmsettings.btnfieldfont.caption
+msgctxt "TFMSETTINGS.BTNFIELDFONT.CAPTION"
+msgid "Шрифт ..."
+msgstr "Font ..."
+
+#: tfmsettings.caption
+msgctxt "TFMSETTINGS.CAPTION"
+msgid "Настройки"
+msgstr "Settings"
+
+#: tfmsettings.cbminimizetotray.caption
+msgid "Сворачивать в трей"
+msgstr "Minimize to tray"
+
+#: tfmsettings.cbshowcopybutton.caption
+msgid "Показывать кнопки копирования"
+msgstr "Show copy buttons"
+
+#: tfmsettings.cbshowsplash.caption
+msgid "Показывать заставку при запуске"
+msgstr "Show splash screen on startup"
+
+#: tfmsettings.edcopyprefix.texthint
+msgid "Префикс"
+msgstr "Prefix"
+
+#: tfmsettings.edcopysuffix.texthint
+msgid "Суффикс"
+msgstr "Suffix"
+
+#: tfmsettings.gbbbcolor.caption
+msgid "Цвет"
+msgstr "Color"
+
+#: tfmsettings.gbcopyfmt.caption
+msgid "Формат копирования"
+msgstr "Copying format"
+
+#: tfmsettings.gbsysselect.caption
+msgid "Системы счисления"
+msgstr "Number systems"
+
+#: tfmsettings.lbbits.caption
+msgid "Разрядность двоичного числа, бит"
+msgstr "Bit depth of a binary number, bits"
+
+#: tfmsettings.lbcopyinfo.caption
+msgid "lbCopyInfo"
+msgstr "lbCopyInfo"
+
+#: tfmsettings.lblanguage.caption
+msgid "Язык интерфейса"
+msgstr "Interface language"
+
+#: tfmsettings.lbshowkind.caption
+msgid "Показывать:"
+msgstr "Show:"
+
+#: tfmsettings.lbshowmenukind.caption
+msgid "Управление:"
+msgstr "Controls:"
+
+#: tfmsettings.lbsize.caption
+msgid "Размер, пиксели"
+msgstr "Size, pixels"
+
+#: tfmsettings.rbshowall.caption
+msgid "все"
+msgstr "all"
+
+#: tfmsettings.rbshowbitbtn.caption
+msgid "битовые кнопки"
+msgstr "bit buttons"
+
+#: tfmsettings.rbshowfields.caption
+msgid "поля ввода"
+msgstr "fields"
+
+#: tfmsettings.rbshowmenu.caption
+msgid "стандартное меню"
+msgstr "standard menu"
+
+#: tfmsettings.rbshowmenuall.caption
+msgid "полное"
+msgstr "full"
+
+#: tfmsettings.rbshowtoolbar.caption
+msgid "панель кнопок"
+msgstr "toolbar"
+
+#: tfmsettings.tsbitbuttons.caption
+msgid "Битовые кнопки"
+msgstr "Bit buttons"
+
+#: tfmsettings.tsfields.caption
+msgid "Поля ввода"
+msgstr "Fields"
+
+#: tfmsettings.tsgeneral.caption
+msgid "Общие"
+msgstr "Common"
+
+#: tfraction.acadd.hint
+msgid "Сложение"
+msgstr "Addition"
+
+#: tfraction.acand.hint
+msgid "Побитовое И"
+msgstr "Bitwise AND"
+
+#: tfraction.acdiv.hint
+msgid "Деление"
+msgstr "Division"
+
+#: tfraction.aclsh.hint
+msgctxt "tfraction.aclsh.hint"
+msgid "Побитовый сдвиг влево"
+msgstr "Bitwise left shift"
+
+#: tfraction.acmod.hint
+msgid "Остаток от деления"
+msgstr "Remainder of the division"
+
+#: tfraction.acmul.hint
+msgid "Умножение"
+msgstr "Multiplication"
+
+#: tfraction.acnand.hint
+msgid "Побитовое И-НЕ"
+msgstr "Bitwise NAND"
+
+#: tfraction.acnor.hint
+msgid "Побитовое ИЛИ-НЕ"
+msgstr "Bitwise NOR"
+
+#: tfraction.acor.hint
+msgid "Побитовое ИЛИ"
+msgstr "Bitwise OR"
+
+#: tfraction.acrsh.hint
+msgctxt "tfraction.acrsh.hint"
+msgid "Побитовый сдвиг вправо"
+msgstr "Bitwise right shift"
+
+#: tfraction.acsub.hint
+msgid "Вычитание"
+msgstr "Subtraction"
+
+#: tfraction.acxnor.hint
+msgid "Побитовое исключающее ИЛИ-НЕ"
+msgstr "Bitwise XNOR"
+
+#: tfraction.acxor.hint
+msgid "Побитовое исключающее ИЛИ"
+msgstr "Bitwise XOR"
+
+#: tfraction.sbopempty.hint
+msgid "Нет операции"
+msgstr "No operation"
+
+#: tfractionpre.acclear.hint
+msgid "Сбросить все биты"
+msgstr "Reset all bits"
+
+#: tfractionpre.acnot.hint
+msgid "Инверсия"
+msgstr "Inversion"
+
+#: tfractionpre.acreverse.hint
+msgid "Обратный порядок бит"
+msgstr "Reverse bit order"
+
+#: tfractionpre.acset.hint
+msgid "Установить все биты"
+msgstr "Set all bits"
+
+#: tfractionpre.acswap.hint
+msgid "Обмен битовыми половинами"
+msgstr "Swap bit halves"
+
+#: tfractionpre.acswapops.hint
+msgid "Поменять операнды местами"
+msgstr "Swap operands"
+
+#: tfractionpre.acto1.caption
+msgid "1"
+msgstr "1"
+
+#: tfractionpre.acto1.hint
+msgid "Копировать в 1-й операнд"
+msgstr "Copy to 1-st operand"
+
+#: tfractionpre.acto2.caption
+msgid "2"
+msgstr "2"
+
+#: tfractionpre.acto2.hint
+msgid "Копировать в 2-й операнд"
+msgstr "Copy to 2-nd operand"
+
+#: tfractionpre.sboppempty.hint
+msgid "Без модификации"
+msgstr "No modification"
+
+#: u_strings.txt_copyinfo
+msgid "При копировании значения поля\\nк нему будет добавлены\\nуказанные префикс и суффикс."
+msgstr "When copying a field value,\\nthe specified prefix and suffix\\nwill be added to it."
+
+#: u_strings.txt_error
+msgid "Ошибка"
+msgstr "Error"
+
+#: u_strings.txt_reset
+msgctxt "u_strings.txt_reset"
+msgid "Сброс"
+msgstr "Reset"
+
+#: u_strings.warn_reset
+msgid "При следующем запуске приложения будут загружены\\nнастройки по умолчанию. Продолжить?"
+msgstr "The next time you start the application,\\nthe default settings will be loaded. Continue?"
+
+#: u_strings.warn_settings
+msgid "Не удалось применить все настройки!\\nВозникла критическая ошибка. Перезапустите приложение.\\nЗавершить работу приложения?"
+msgstr "Failed to apply all settings!\\\\nA fatal error has occurred. Restart the application.\\\\nTerminate the application?"
+
+#: u_utilities.byte_multiple_1
+msgctxt "u_utilities.byte_multiple_1"
+msgid "байт"
+msgstr "byte"
+
+#: u_utilities.byte_multiple_2
+msgid "байта"
+msgstr "bytes"
+
+#: u_utilities.byte_multiple_5
+msgctxt "u_utilities.byte_multiple_5"
+msgid "байт"
+msgstr "bytes"
+
+#: u_utilities.byte_single
+msgctxt "u_utilities.byte_single"
+msgid "байт"
+msgstr "bytes"
+

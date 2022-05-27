@@ -1,0 +1,14 @@
+TFRACTION.SBOPEMPTY.HINT=Нет операции
+TFRACTION.ACADD.HINT=Сложение
+TFRACTION.ACSUB.HINT=Вычитание
+TFRACTION.ACMUL.HINT=Умножение
+TFRACTION.ACDIV.HINT=Деление
+TFRACTION.ACMOD.HINT=Остаток от деления
+TFRACTION.ACOR.HINT=Побитовое ИЛИ
+TFRACTION.ACNOR.HINT=Побитовое ИЛИ-НЕ
+TFRACTION.ACAND.HINT=Побитовое И
+TFRACTION.ACNAND.HINT=Побитовое И-НЕ
+TFRACTION.ACXOR.HINT=Побитовое исключающее ИЛИ
+TFRACTION.ACXNOR.HINT=Побитовое исключающее ИЛИ-НЕ
+TFRACTION.ACLSH.HINT=Побитовый сдвиг влево
+TFRACTION.ACRSH.HINT=Побитовый сдвиг вправо
