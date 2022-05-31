@@ -19,7 +19,7 @@
       <UseVersionInfo Value="True"/>
       <AutoIncrementBuild Value="True"/>
       <MajorVersionNr Value="1"/>
-      <BuildNr Value="16"/>
+      <BuildNr Value="17"/>
       <Language Value="0419"/>
       <StringTable Comments="микроКонвертер чисел\n" CompanyName="https://gitlab.com/riva-lab/uConverter" FileDescription="uConverter" InternalName="uConverter" LegalCopyright="Riva, 2015, 2017, 2022" ProductName="uConverter" ProductVersion=""/>
     </VersionInfo>

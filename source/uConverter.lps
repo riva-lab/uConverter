@@ -128,12 +128,11 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <IsVisibleTab Value="True"/>
-        <TopLine Value="16"/>
-        <CursorPos Y="147"/>
+        <TopLine Value="214"/>
+        <CursorPos X="19" Y="290"/>
         <FoldState Value=" T7MC{I T3k7074 piYjG0L5]9Zia296 pjEkM0n1 T6kI223 T0ke647v"/>
         <UsageCount Value="200"/>
         <Loaded Value="True"/>
-        <LoadedDesigner Value="True"/>
       </Unit1>
       <Unit2>
         <Filename Value="fm_about.pas"/>
@@ -170,13 +169,12 @@
         <ComponentName Value="fmSettings"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-        <EditorIndex Value="1"/>
-        <TopLine Value="435"/>
-        <CursorPos X="19" Y="442"/>
-        <FoldState Value=" T7LG{i T3kU0Y4 pj4k70T716 T6kV219 T0ke657 piYlQ83023T"/>
+        <EditorIndex Value="2"/>
+        <TopLine Value="243"/>
+        <CursorPos Y="421"/>
+        <FoldState Value=" T7LG{i T3kU0Y4 pj4k70T7 piYjd0Z6 T6kV219 T0ke65[P5lQ835h"/>
         <UsageCount Value="200"/>
         <Loaded Value="True"/>
-        <LoadedDesigner Value="True"/>
       </Unit5>
       <Unit6>
         <Filename Value="fm_confirm.pas"/>
@@ -206,7 +204,7 @@
         <ResourceBaseClass Value="Frame"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="23"/>
-        <UsageCount Value="190"/>
+        <UsageCount Value="191"/>
       </Unit8>
       <Unit9>
         <Filename Value="fr_number.pas"/>
@@ -214,10 +212,12 @@
         <ComponentName Value="frNumber"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Frame"/>
-        <EditorIndex Value="-1"/>
-        <CursorPos Y="515"/>
-        <FoldState Value=" T7GE' T3jH0FA piXjT047 pjNjA2B4]Icjc093]IC[R4 T6jI21B T0jQ639]Xgo18G6l"/>
-        <UsageCount Value="90"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="279"/>
+        <CursorPos Y="450"/>
+        <FoldState Value=" T7GE{0 T3jJ0FB piZjX066 pjHj42B4]Icjc093]ICjT04 T6jK219 T0jS639]Xgng8G6G"/>
+        <UsageCount Value="91"/>
+        <Loaded Value="True"/>
       </Unit9>
       <Unit10>
         <Filename Value="fr_preaction.pas"/>
@@ -229,7 +229,7 @@
         <TopLine Value="4"/>
         <CursorPos X="47" Y="8"/>
         <FoldState Value=" T7DHg T3iK0D2 T0iN691g"/>
-        <UsageCount Value="84"/>
+        <UsageCount Value="85"/>
       </Unit10>
       <Unit11>
         <Filename Value="fr_action.pas"/>
@@ -240,7 +240,7 @@
         <EditorIndex Value="-1"/>
         <CursorPos X="25" Y="6"/>
         <FoldState Value=" T7DEh T3iL0N T0iO6Jv"/>
-        <UsageCount Value="83"/>
+        <UsageCount Value="84"/>
       </Unit11>
       <Unit12>
         <Filename Value="u_operations.pas"/>
@@ -248,7 +248,7 @@
         <EditorIndex Value="-1"/>
         <CursorPos Y="67"/>
         <FoldState Value=" T3W073 T6g21s"/>
-        <UsageCount Value="76"/>
+        <UsageCount Value="77"/>
       </Unit12>
       <Unit13>
         <Filename Value="u_converter.pas"/>
@@ -256,7 +256,7 @@
         <EditorIndex Value="-1"/>
         <CursorPos Y="125"/>
         <FoldState Value=" T7DLc T3iF0B8 piXjK031 T6iG21]80j48739"/>
-        <UsageCount Value="76"/>
+        <UsageCount Value="77"/>
       </Unit13>
       <Unit14>
         <Filename Value="convert.pas"/>
@@ -682,87 +682,127 @@
         <UsageCount Value="8"/>
       </Unit69>
     </Units>
-    <JumpHistory Count="20" HistoryIndex="19">
+    <JumpHistory Count="30" HistoryIndex="29">
       <Position1>
-        <Filename Value="fm_main.pas"/>
-        <Caret Line="92" Column="30" TopLine="92"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="175" TopLine="161"/>
       </Position1>
       <Position2>
-        <Filename Value="fm_main.pas"/>
-        <Caret Line="91" Column="30" TopLine="91"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="181" TopLine="161"/>
       </Position2>
       <Position3>
-        <Filename Value="fm_main.pas"/>
-        <Caret Line="90" Column="30" TopLine="90"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="173" TopLine="161"/>
       </Position3>
       <Position4>
-        <Filename Value="fm_main.pas"/>
-        <Caret Line="388" Column="9" TopLine="370"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="175" TopLine="161"/>
       </Position4>
       <Position5>
-        <Filename Value="fm_settings.pas"/>
-        <Caret Line="289" Column="71" TopLine="289"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="176" TopLine="161"/>
       </Position5>
       <Position6>
-        <Filename Value="fm_settings.pas"/>
-        <Caret Line="288" Column="71" TopLine="288"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="181" TopLine="161"/>
       </Position6>
       <Position7>
-        <Filename Value="fm_main.pas"/>
-        <Caret Line="382" Column="53" TopLine="367"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="173" TopLine="161"/>
       </Position7>
       <Position8>
-        <Filename Value="fm_main.pas"/>
-        <Caret Line="13" Column="22"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="184" TopLine="161"/>
       </Position8>
       <Position9>
-        <Filename Value="fm_main.pas"/>
-        <Caret Line="360" TopLine="346"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="169" TopLine="161"/>
       </Position9>
       <Position10>
-        <Filename Value="fm_main.pas"/>
-        <Caret Line="361" TopLine="348"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="186" TopLine="162"/>
       </Position10>
       <Position11>
-        <Filename Value="fm_main.pas"/>
-        <Caret Line="5" Column="11"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="169" TopLine="161"/>
       </Position11>
       <Position12>
-        <Filename Value="fm_settings.pas"/>
-        <Caret Line="443" Column="18" TopLine="427"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="170" TopLine="161"/>
       </Position12>
       <Position13>
-        <Filename Value="fm_settings.pas"/>
-        <Caret Line="441" Column="27" TopLine="430"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="171" TopLine="161"/>
       </Position13>
       <Position14>
-        <Filename Value="fm_main.pas"/>
-        <Caret Line="142"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="173" TopLine="161"/>
       </Position14>
       <Position15>
-        <Filename Value="fm_main.pas"/>
-        <Caret Line="143" TopLine="16"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="175" TopLine="161"/>
       </Position15>
       <Position16>
-        <Filename Value="fm_main.pas"/>
-        <Caret Line="144" TopLine="16"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="181" TopLine="161"/>
       </Position16>
       <Position17>
-        <Filename Value="fm_main.pas"/>
-        <Caret Line="145" TopLine="16"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="173" TopLine="161"/>
       </Position17>
       <Position18>
-        <Filename Value="fm_main.pas"/>
-        <Caret Line="146" TopLine="16"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="184" TopLine="161"/>
       </Position18>
       <Position19>
-        <Filename Value="fm_settings.pas"/>
-        <Caret Line="421" TopLine="398"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="185" TopLine="161"/>
       </Position19>
       <Position20>
-        <Filename Value="fm_settings.pas"/>
-        <Caret Line="443" TopLine="398"/>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="169" TopLine="161"/>
       </Position20>
+      <Position21>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="170" TopLine="161"/>
+      </Position21>
+      <Position22>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="171" TopLine="161"/>
+      </Position22>
+      <Position23>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="173" TopLine="161"/>
+      </Position23>
+      <Position24>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="175" TopLine="161"/>
+      </Position24>
+      <Position25>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="181" TopLine="161"/>
+      </Position25>
+      <Position26>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="173" TopLine="161"/>
+      </Position26>
+      <Position27>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="184" TopLine="161"/>
+      </Position27>
+      <Position28>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="163" TopLine="161"/>
+      </Position28>
+      <Position29>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="548" Column="8" TopLine="530"/>
+      </Position29>
+      <Position30>
+        <Filename Value="fr_number.pas"/>
+        <Caret Line="449" Column="35" TopLine="443"/>
+      </Position30>
     </JumpHistory>
   </ProjectSession>
 </CONFIG>

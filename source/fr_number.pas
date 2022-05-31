@@ -40,9 +40,11 @@ type
     FColorRect:      Tcolor;
     FFontBitBtn:     TFont;
     FFontField:      TFont;
+    FModifyLast:     TOperationUnary;
     FModify:         TOperationUnary;
     FSize:           Integer;
     FReadOnly:       Boolean;
+    FUpdateLock:     Boolean;
 
     function GetBit(Index: Integer): Boolean;
     function GetSystems(Index: Integer): Boolean;
@@ -160,8 +162,6 @@ procedure TfrNumber.SetFontField(AValue: TFont);
   end;
 
 procedure TfrNumber.SetModify(AValue: TOperationUnary);
-  const
-    last: TOperationUnary = ouNone;
   var
     i:   TOperationUnary;
     tmp: UInt32;
@@ -170,7 +170,7 @@ procedure TfrNumber.SetModify(AValue: TOperationUnary);
     FModify := AValue;
     tmp     := FConvert.Decimal;
 
-    for i in [last, FModify] do
+    for i in [FModifyLast, FModify] do
       begin
       case i of
         ouNot: tmp     := OperationUnary(ouNot, tmp);
@@ -181,7 +181,7 @@ procedure TfrNumber.SetModify(AValue: TOperationUnary);
       tmp := tmp and UInt32((UInt64(1) shl FBits) - 1);
       end;
 
-    last := FModify;
+    FModifyLast := FModify;
     SetValue(tmp);
   end;
 
@@ -448,14 +448,12 @@ procedure TfrNumber.OnCopyClick(Sender: TObject);
   end;
 
 procedure TfrNumber.UpdateFrame;
-  const
-    lock: Boolean = False;
   var
     i:   Integer;
     tmp: LongWord;
   begin
-    if lock then Exit;
-    lock := True;
+    if FUpdateLock then Exit;
+    FUpdateLock := True;
 
     tmp := 0;
     for i := FBits - 1 downto 0 do
@@ -490,7 +488,7 @@ procedure TfrNumber.UpdateFrame;
         end;
 
     SetValue(tmp);
-    lock := False;
+    FUpdateLock := False;
   end;
 
 procedure TfrNumber.UpdateBits;
@@ -546,7 +544,9 @@ procedure TfrNumber.Init(AReadOnly: Boolean);
     Systems[10] := True;
     Size        := 30;
     Bits        := 8;
+    FModifyLast := ouNone;
     FModify     := ouNone;
+    FUpdateLock := False;
 
     SetValue(FConvert.Decimal);
   end;
